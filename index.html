@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Quote Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <h1>Random Quote Generator</h1>
+    <p>Using Fetch API & Public API</p>
+</header>
+
+<main class="container">
+
+    <button id="getQuoteBtn">Get Quote</button>
+
+    <!-- Loading indicator -->
+    <p id="loading" class="hidden">Loading...</p>
+
+    <!-- Quote display -->
+    <div id="quoteBox">
+        <p id="quoteText"></p>
+        <p id="quoteAuthor"></p>
+    </div>
+
+    <!-- Error message -->
+    <p id="errorMsg" class="error"></p>
+
+</main>
+
+<footer class="footer">
+    <p>© 2026 Web Development Internship</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

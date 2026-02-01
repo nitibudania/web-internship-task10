@@ -1,0 +1,76 @@
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+    text-align: center;
+}
+
+/* Header */
+.header {
+    background-color: #1f2933;
+    color: white;
+    padding: 25px;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 500px;
+    margin: 40px auto;
+}
+
+/* Button */
+button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #1f2933;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #374151;
+}
+
+/* Quote Box */
+#quoteBox {
+    margin-top: 20px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    min-height: 100px;
+}
+
+/* Quote Author */
+#quoteAuthor {
+    margin-top: 10px;
+    font-style: italic;
+}
+
+/* Loading */
+.hidden {
+    display: none;
+}
+
+/* Error */
+.error {
+    color: #dc2626;
+    margin-top: 15px;
+}
+
+/* Footer */
+.footer {
+    margin-top: 40px;
+    padding: 15px;
+    background-color: #e5e7eb;
+}
